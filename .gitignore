@@ -1,0 +1,17 @@
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.lic
+.env*
+*.log
+*.sol
+*.mps*
+*.lp
+*.cbf*
+*.zip
+*.tgz
+*.whl
+

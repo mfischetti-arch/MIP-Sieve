@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use MIP-Sieve, please cite this software and the companion paper."
+type: software
+title: "MIP-Sieve"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+doi: "10.5281/zenodo.25386285"
+repository-code: "https://github.com/mfischetti-arch/MIP-Sieve"
+authors:
+  - family-names: Fischetti
+    given-names: Matteo
+    affiliation: "Department of Information Engineering, University of Padova, Italy"
+    orcid: "https://orcid.org/0000-0001-6601-0568"
+keywords:
+  - mixed-integer programming
+  - preprocessing
+  - reformulation
+preferred-citation:
+  type: unpublished
+  title: "MIP-Sieve: A modular framework for structure-aware MIP preprocessing"
+  authors:
+    - family-names: Fischetti
+      given-names: Matteo
+      affiliation: "Department of Information Engineering, University of Padova, Italy"
+      orcid: "https://orcid.org/0000-0001-6601-0568"
+  year: 2026
+  doi: "10.5281/zenodo.25386287"
+  url: "https://doi.org/10.5281/zenodo.25386287"

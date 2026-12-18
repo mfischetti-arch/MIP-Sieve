@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mip-sieve"
+version = "1.0.0"
+description = "Recognize structure, reformulate and recover solutions in MIP preprocessing"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Matteo Fischetti", email = "matteo.fischetti@unipd.it"}]
+requires-python = ">=3.12"
+dependencies = ["numpy==2.5.1", "scipy==1.18.0"]
+
+[project.urls]
+Repository = "https://github.com/mfischetti-arch/MIP-Sieve"
+Zenodo = "https://doi.org/10.5281/zenodo.25386285"
+Paper = "https://doi.org/10.5281/zenodo.25386287"
+
+[project.optional-dependencies]
+gurobi = ["gurobipy==13.0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mip_sieve"]
