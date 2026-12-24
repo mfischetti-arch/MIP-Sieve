@@ -25,5 +25,6 @@ preferred-citation:
       affiliation: "Department of Information Engineering, University of Padova, Italy"
       orcid: "https://orcid.org/0000-0001-6601-0568"
   year: 2026
-  doi: "10.5281/zenodo.25386287"
-  url: "https://doi.org/10.5281/zenodo.25386287"
+  version: "2"
+  doi: "10.5281/zenodo.25598554"
+  url: "https://doi.org/10.5281/zenodo.25598554"

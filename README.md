@@ -64,4 +64,4 @@ The source code, tests, documentation and module guide (`skills/mip-sieve/SKILL.
 
 - Source repository: [https://github.com/mfischetti-arch/MIP-Sieve](https://github.com/mfischetti-arch/MIP-Sieve) (tag `v1.0.0`)
 - Software archive (Zenodo): [doi:10.5281/zenodo.25386285](https://doi.org/10.5281/zenodo.25386285)
-- Companion preprint, Online Resource 1 and verification archives for Tables 6–9 (Zenodo): [doi:10.5281/zenodo.25386287](https://doi.org/10.5281/zenodo.25386287) (CC BY 4.0 for text and derived records; MIT for verification scripts)
+- Companion preprint (v2), Online Resource 1 and verification archives for Tables 6–9 (Zenodo): [doi:10.5281/zenodo.25598554](https://doi.org/10.5281/zenodo.25598554) (latest version concept DOI: [doi:10.5281/zenodo.25386286](https://doi.org/10.5281/zenodo.25386286); v1: [doi:10.5281/zenodo.25386287](https://doi.org/10.5281/zenodo.25386287); CC BY 4.0 for text and derived records; MIT for verification scripts)
