@@ -15,3 +15,6 @@ build/
 *.tgz
 *.whl
 
+!experiments/records/*.tgz
+experiments/data/
+experiments/out_*/

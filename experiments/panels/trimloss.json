@@ -1,0 +1,26 @@
+[
+ {
+  "file": "tls2.cbf.gz",
+  "sha": "ab99fac8fbffabba423860cbf75345dbecd058c1fc04f8ff57ce661ffcf6a734"
+ },
+ {
+  "file": "tls4.cbf.gz",
+  "sha": "0e1882e77cdfbeebc39a20a92ea0621271cc59793ae2c86ebcd5a837ee5ae6fc"
+ },
+ {
+  "file": "tls5.cbf.gz",
+  "sha": "6d66c5846349382120d3d02f2c7cbad65183290f9416862d11c9ec474120c26b"
+ },
+ {
+  "file": "tls6.cbf.gz",
+  "sha": "90d21a63cd4d736242c890425fe03b70978b043b23358f2bccc7d76600b44a89"
+ },
+ {
+  "file": "tls7.cbf.gz",
+  "sha": "4d27f588ae8d071b993f8a5e6de646885ccb95891fc041afb443f61997712046"
+ },
+ {
+  "file": "tls12.cbf.gz",
+  "sha": "0bb65d0499e78f20700f4fe1349f67445ae281cb0f6c3b76ff2a325252ee7c4b"
+ }
+]

@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use MIP-Sieve, please cite this software and the companion paper."
 type: software
 title: "MIP-Sieve"
-version: "1.0.0"
-date-released: "2026-12-18"
+version: "1.1.0"
+date-released: "2026-12-26"
 license: MIT
-doi: "10.5281/zenodo.25386285"
+doi: "10.5281/zenodo.25653820"
 repository-code: "https://github.com/mfischetti-arch/MIP-Sieve"
 authors:
   - family-names: Fischetti

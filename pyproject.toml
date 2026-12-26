@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mip-sieve"
-version = "1.0.0"
+version = "1.1.0"
 description = "Recognize structure, reformulate and recover solutions in MIP preprocessing"
 readme = "README.md"
 license = "MIT"
@@ -15,11 +15,11 @@ dependencies = ["numpy==2.5.1", "scipy==1.18.0"]
 
 [project.urls]
 Repository = "https://github.com/mfischetti-arch/MIP-Sieve"
-Zenodo = "https://doi.org/10.5281/zenodo.25386285"
+Zenodo = "https://doi.org/10.5281/zenodo.25386284"
 Paper = "https://doi.org/10.5281/zenodo.25598554"
 
 [project.optional-dependencies]
-gurobi = ["gurobipy==13.0.3"]
+gurobi = ["gurobipy>=13.0,<15"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
